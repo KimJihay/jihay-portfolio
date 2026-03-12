@@ -1,0 +1,28 @@
+/* Custom animation for the background */
+@keyframes fluidGradient {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.animated-bg {
+  /* Using your emerald and dark colors from tailwind.config.js */
+  background: linear-gradient(
+    -45deg,
+    #040a08, /* brand-dark */
+    #064e3b, /* brand-surface */
+    #10b981, /* brand-primary */
+    #040a08  /* brand-dark */
+  );
+  background-size: 400% 400%;
+  animation: fluidGradient 15s ease infinite;
+  position: fixed;
+  inset: 0;
+  z-index: -1; /* Ensures it stays behind your content */
+}

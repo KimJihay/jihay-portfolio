@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-dark: #040a08;
+  --color-brand-primary: #10b981;
+  --color-brand-surface: #064e3b;
+}
+
+/* REMOVE background-color from :root and html */
+:root {
+  color: #cbd5e1;
+}
+
+/* index.css */
+
+html, body {
+  margin: 0;
+  padding: 0;
+  /* Change this to transparent so we can see through to the -z-index layer */
+  background-color: transparent; 
+  scroll-behavior: smooth;
+}
+
+/* This is the new base layer that stays behind the animated mesh */
+html {
+  background: #000; 
+}
+
+#root {
+  background: transparent;
+}
